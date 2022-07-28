@@ -1,4 +1,4 @@
-# Predictive maintenance with TinyML and Azure Sphere
+# AI Powered Predictive maintenance with Azure Sphere and Azure Anomaly Detector
 
 This wiki provides end-to-end documentation for the solution. Refer to the table of contents found on the right-hand side of this page.
 
